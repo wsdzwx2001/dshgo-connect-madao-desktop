@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Madao (CodeArts) for DSH Desktop",
+    "description": "Connects Huawei Cloud CodeArts Agent (Madao) to DSH Desktop through a local OpenAI-compatible bridge. Open the 码道 CodeArts page in the sidebar to fill in credentials, test the connection, sync and enable models, and check in daily; a compact status chip sits below the composer."
+  }
+}

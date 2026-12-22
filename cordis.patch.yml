@@ -1,0 +1,7 @@
+# dshgo-connect-madao-desktop：只声明插件本身。
+# 不在这里写 llm-pi-ai.config：profile patch 会整段替换该插件配置，
+# 静态 patch 里的 provider 会抹掉别的 provider。模型清单统一由
+# configEditor 在干净启动同步后 / 保存凭证 / 同步模型时写入 profile。
+- insert:
+    - id: dshgo-connect-madao-desktop
+      name: dshgo-connect-madao-desktop

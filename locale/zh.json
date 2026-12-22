@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "码道 CodeArts（桌面端 DSH）",
+    "description": "通过本机 OpenAI 兼容桥把华为云码道（CodeArts Agent）接入桌面端 DSH。在侧栏打开「码道 CodeArts」页面填写凭证、测试连接、同步并启用模型、每日签到；输入框下方有紧凑的状态条。"
+  }
+}

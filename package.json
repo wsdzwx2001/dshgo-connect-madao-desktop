@@ -1,0 +1,66 @@
+{
+  "name": "dshgo-connect-madao-desktop",
+  "version": "0.4.1",
+  "description": "华为云码道（CodeArts Agent）接入桌面端 DSH：本机 OpenAI 兼容桥 + 原生侧栏面板与输入框状态条",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-desktop",
+    "madao",
+    "codearts",
+    "huawei",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "author": "dshgo-connect-madao contributors",
+  "scripts": {
+    "test": "node test/efforts.mjs && node test/security.mjs && node test/e2e.mjs && node test/ui.mjs && node test/bootstrap.mjs && node test/fixes.mjs && node test/auto-checkin.mjs && node test/desktop.mjs"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wsdzwx2001/dshgo-connect-madao-desktop.git"
+  },
+  "homepage": "https://github.com/wsdzwx2001/dshgo-connect-madao-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/wsdzwx2001/dshgo-connect-madao-desktop/issues"
+  }
+}
