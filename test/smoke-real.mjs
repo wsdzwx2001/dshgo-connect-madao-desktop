@@ -4,7 +4,7 @@
 //   node test/smoke-real.mjs                  # 用 ~/.config 或 MADAO_* 环境变量里的凭证
 //   MADAO_SMOKE_PORT=8767 node test/smoke-real.mjs
 //
-// 这是手工步骤，不在 `npm test` 里（会连真实网关，CI 里跑会花流量）。
+// 这是手工步骤，不在常规回归里（会连真实网关，自动跑会花流量）。
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { createBridge } from '../lib/bridge.js'

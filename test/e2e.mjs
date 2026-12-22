@@ -76,7 +76,7 @@ async function main() {
   const results = {}
 
   // ── 原插件（真实入口 index.js，不是 CLI 副本）────────────────
-  // 仓库里没有原插件源码：找不到就跳过对拍，别让 npm test 在这台机器以外失败。
+  // 仓库里没有原插件源码：找不到就跳过对拍，别让本套测试在这台机器以外失败。
   let applyOriginal = null
   try {
     ;({ apply: applyOriginal } = await import('/tmp/orig-madao/lib/index.js'))
