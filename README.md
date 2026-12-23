@@ -1,5 +1,7 @@
 # dshgo-connect-madao-desktop
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 把华为云 **码道（CodeArts Agent）** 接入 **桌面端 DSH**：本机 OpenAI 兼容桥 + 原生侧栏面板 + 输入框下方状态条。
 
 它是 [dshgo-connect-madao 0.4.1](https://www.npmjs.com/package/dshgo-connect-madao/v/0.4.1) 的桌面端适配版：桥接与模型同步逻辑沿用原版，界面从 dsh-go 专用的 `ctx.dshGo` 面板改成了 DSH Desktop 的原生插槽（`sidebar.panellist`、`main`、`conversation.composer.dock`）。
@@ -44,3 +46,9 @@ dsh plugin --profile desktop add ./dshgo-connect-madao-desktop
 - 桥接端口被占用：换端口可在插件行的 `config` 里设置 `port`（同时会自动写进 provider 的 baseURL）。
 - 模型没出现在选择器里：确认至少启用了一个模型；保存凭证或点「同步模型」会触发 provider 重写；仍不行请重启 DSH Desktop 再试。
 - 卸载：在插件页移除，或 `dsh plugin --profile desktop remove dshgo-connect-madao-desktop`；选择器中残留的「码道 CodeArts」在「设置 → 模型」里删 `madao-go` provider。
+
+## 许可
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE)：
+对除 Anthropic, PBC 及其关联方以外的所有人提供 MIT 式许可。该许可证属于 source-available，
+不是 OSI 认可的开源许可证。

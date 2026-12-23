@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.0 — 2026-12-23
+
+**许可证变更**
+
+- 许可证由 MIT 改为 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE)：
+  对除 Anthropic, PBC 及其关联方以外的所有人保留 MIT 式许可；`package.json` 的 `license`
+  字段改为 `SEE LICENSE IN LICENSE`
+- 同步更新 README 的许可说明；功能代码无变化
+- 已发布的 0.4.1 / 0.4.2 仍按当时的 MIT 许可分发，不影响已获得副本的使用
+
 ## 0.4.2 — 2026-12-22
 
 **发布清单修正（无功能变化）**
