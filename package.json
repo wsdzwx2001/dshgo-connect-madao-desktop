@@ -1,6 +1,6 @@
 {
   "name": "dshgo-connect-madao-desktop",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "华为云码道（CodeArts Agent）接入桌面端 DSH：本机 OpenAI 兼容桥 + 原生侧栏面板与输入框状态条",
   "type": "module",
   "main": "lib/index.js",
